@@ -1,0 +1,4 @@
+Car|0001|BMW|i8|7500|1|2|4
+Motorcycle|M001|Harley Davidson|Street Glide|3800|0|5
+Car|C001|Volkswagen|Polo|7000|0|4|5
+Car|0002|Ford|Figo|6000|1|4|4
